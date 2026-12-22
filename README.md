@@ -1,6 +1,6 @@
 # Which Exploited Vulnerabilities Become Ransomware Targets?
 
-Coursework analysis by **Rakitha Balasuiya**, joining the CISA Known Exploited Vulnerabilities (KEV) catalog to CVE Program records maintained in CVE List V5.
+Coursework analysis by **Rakitha Balasuriya**, joining the CISA Known Exploited Vulnerabilities (KEV) catalog to CVE Program records maintained in CVE List V5.
 
 The project asks two questions: can CVE traits predict the time until KEV listing, and can they identify which listed vulnerabilities have known ransomware use? The first apparent result largely disappears after accounting for the catalog's November 2021 launch. The second shows a modest ranking signal that needs stronger validation before operational use.
 

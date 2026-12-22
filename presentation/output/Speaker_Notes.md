@@ -1,6 +1,6 @@
 # KEV presentation speaker notes
 
-Presenter: Rakitha Balasuiya
+Presenter: Rakitha Balasuriya
 
 Target talk: 10 minutes 30 seconds, excluding questions. Slides 1–5: 3:00; slides 6–9: 4:05; slides 10–13: 3:25.
 
